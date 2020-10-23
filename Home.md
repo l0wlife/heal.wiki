@@ -4,4 +4,5 @@ Welcome to the heal wiki!<br>
 3. _type `insmod heal.ko` to insert module_<br>
 4. _type `rmmod heal` to remove module_<br>
 
-_end!_
+<t>_end!_<br>
+_greetz to lowlife @ all friends_
